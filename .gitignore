@@ -1,0 +1,20 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Local database
+recipe_finder.db
+
+# Node/React Native
+mobile/node_modules/
+mobile/.expo/
+mobile/dist/
+mobile/web-build/
+mobile/npm-debug.*
+
+# macOS
+.DS_Store
+
+
